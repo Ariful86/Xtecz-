@@ -46,6 +46,11 @@ Websites and Apps = [
   ["Cherri","https://cdn.jsdelivr.net/gh/cherriunblocked/svg@main/index.svg"]
   ["Void Network","https://cdn.jsdelivr.net/gh/VoidNetworkOnTop/pecho@main/loader.svg"]
   ["Poki","https://poki.com"]
+  ["Petezah","https://cdn.jsdelivr.net/gh/pinapple-petezah/homework/main.svg"]
+  ["Axiom","https://cdn.jsdelivr.net/gh/Sloth648/caverned-spooky-wraith@main/axiom.svg"]
+  ["Now.gg","https://now.gg"]
+  ["Instagram","https://instagram.com"]
+  ["Tiktok","https://tiktok.com"]
 ];
 
 function loadApps() {
@@ -64,7 +69,7 @@ const aiModels = [
   ["Gemini", "https://gemini.google.com"],
   ["Claude", "https://claude.ai"],
   ["DeepSeek", "https://chat.deepseek.com"],
-  ["Copilot", "https://copilot.microsoft.com"],
+  ["Copilot", "https://copilotstudio.microsoft.com"],
   ["Perplexity", "https://perplexity.ai"]
 ];
 
