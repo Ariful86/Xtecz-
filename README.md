@@ -30,8 +30,8 @@ function filterGames() {
     `).join("");
 }
 
-// 12 APPS
-const apps = [
+//APPS
+Websites and Apps = [
   ["YouTube", "https://youtube.com"],
   ["Google", "https://google.com"],
   ["Gmail", "https://gmail.com"],
@@ -41,9 +41,11 @@ const apps = [
   ["Wikipedia", "https://wikipedia.org"],
   ["Scratch", "https://scratch.mit.edu"],
   ["Twitch", "https://twitch.tv"],
-  ["Reddit", "https://reddit.com"],
-  ["Pinterest", "https://pinterest.com"],
-  ["Khan Academy", "https://khanacademy.org"]
+  ["Froggies Aracde","https://froggiesarcade.net"]
+  ["Crazy Games","https://crazygames.com"]
+  ["Cherri","https://cdn.jsdelivr.net/gh/cherriunblocked/svg@main/index.svg"]
+  ["Void Network","https://cdn.jsdelivr.net/gh/VoidNetworkOnTop/pecho@main/loader.svg"]
+  ["Poki","https://poki.com"]
 ];
 
 function loadApps() {
