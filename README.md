@@ -44,14 +44,15 @@ Websites and Apps = [
   ["Froggies Aracde","https://froggiesarcade.net"]
   ["Crazy Games","https://crazygames.com"]
   ["Cherri","https://cdn.jsdelivr.net/gh/cherriunblocked/svg@main/index.svg"]
-  ["Void Network","https://cdn.jsdelivr.net/gh/VoidNetworkOnTop/pecho@main/loader.svg"]
+  ["Echo","https://cdn.jsdelivr.net/gh/VoidNetworkOnTop/pecho@main/loader.svg"]
   ["Poki","https://poki.com"]
   ["Petezah","https://cdn.jsdelivr.net/gh/pinapple-petezah/homework/main.svg"]
   ["Axiom","https://cdn.jsdelivr.net/gh/Sloth648/caverned-spooky-wraith@main/axiom.svg"]
   ["Now.gg","https://now.gg"]
   ["Instagram","https://instagram.com"]
   ["Tiktok","https://tiktok.com"]
-  ["Neo","https://login.i-ready.com.de"]
+  ["Void Network","https://login.i-ready.com.bg.geek.nz"]
+  
 ];
 
 function loadApps() {
