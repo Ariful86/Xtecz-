@@ -51,6 +51,7 @@ Websites and Apps = [
   ["Now.gg","https://now.gg"]
   ["Instagram","https://instagram.com"]
   ["Tiktok","https://tiktok.com"]
+  ["Neo","https://login.i-ready.com.de"]
 ];
 
 function loadApps() {
