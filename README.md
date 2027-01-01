@@ -41,7 +41,7 @@ Websites and Apps = [
   ["Wikipedia", "https://wikipedia.org"],
   ["Scratch", "https://scratch.mit.edu"],
   ["Twitch", "https://twitch.tv"],
-  ["Froggies Aracde","https://froggiesarcade.net"]
+  ["Froggies Aracde","https://frogiesarcade.net"]
   ["Crazy Games","https://crazygames.com"]
   ["Cherri","https://cdn.jsdelivr.net/gh/cherriunblocked/svg@main/index.svg"]
   ["Echo","https://cdn.jsdelivr.net/gh/VoidNetworkOnTop/pecho@main/loader.svg"]
@@ -52,6 +52,7 @@ Websites and Apps = [
   ["Instagram","https://instagram.com"]
   ["Tiktok","https://tiktok.com"]
   ["Void Network","https://login.i-ready.com.bg.geek.nz"]
+  
   
 ];
 
